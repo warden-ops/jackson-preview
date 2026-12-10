@@ -300,3 +300,61 @@ main > .price-layout1:not(:last-child) { padding-bottom: 100px; }
 .vs-btn.jr-btn-call:hover { background-color: var(--theme-color); }
 .vs-mobile-menu ul li a, .main-menu a, .menu-style1 a { text-transform: none !important; }
 .jr-menu-actions .vs-btn{white-space:nowrap;padding-left:18px;padding-right:18px;font-size:15px}.jr-menu-actions .vs-btn i,.jr-menu-actions .vs-btn svg{margin-right:6px}
+
+/* Flèches du carrousel d'accueil : collées aux bords, jamais par-dessus le titre (Dec 10) */
+@media (min-width: 1200px) {
+  .hero-layout3 .hero-nav-box2 .hero-arrow[data-slick-prev] { left: 12px; }
+  .hero-layout3 .hero-nav-box2 .hero-arrow[data-slick-next] { right: 12px; }
+}
+@media (min-width: 1200px) and (max-width: 1279px) {
+  .hero-layout3 .hero-nav-box2 .hero-arrow { width: 64px; height: 64px; line-height: 58px; }
+  .hero-layout3 .hero-nav-box2 .hero-arrow[data-slick-prev] { left: 10px; }
+  .hero-layout3 .hero-nav-box2 .hero-arrow[data-slick-next] { right: 10px; }
+}
+
+/* Cartes sous l'accueil : même hauteur + boutons visibles (Dec 10) */
+.feature-layout2 .slick-track { display: flex !important; align-items: stretch; }
+.feature-layout2 .slick-slide { height: auto; display: flex; }
+.feature-layout2 .slick-slide > div { display: flex; width: 100%; }
+.feature-layout2 .slick-slide [class*="col-"] { display: flex; width: 100%; }
+.feature-layout2 .feature_style2 { display: flex; flex-direction: column; align-items: center; width: 100%; height: 100%; padding-bottom: 110px; }
+.feature-layout2 .feature_style2 .jr-feature-btn { margin-top: auto; background-color: var(--theme-color); color: #fff; padding: 14px 30px; font-weight: 700; white-space: nowrap; }
+.feature-layout2 .feature_style2 .jr-feature-btn i { margin-left: 8px; }
+.feature-layout2 .feature_style2 .jr-feature-btn:hover { background-color: var(--title-color); color: #fff; }
+.feature-layout2 .feature_style2 .feature_text { margin-bottom: 22px; }
+
+/* Chiffres clés : libellés lisibles, sans majuscule forcée (Dec 10) */
+.vs-counter .counter-style .sec-title3, .vs-counter .counter-style .sec-subtitle { text-transform: none; }
+.vs-counter .counter-style .sec-subtitle { font-size: 20px; font-weight: 600; }
+
+/* Cartes « blogue » : badge brun assez large pour le texte, pilule de méta entière, même hauteur (Dec 10) */
+.blog-layout-5.style1 .vs-blog .blog-date { width: auto; min-width: 64px; height: auto; min-height: 44px; padding: 10px 12px; white-space: nowrap; font-size: 17px; font-weight: 600; line-height: 1.2; display: inline-flex; align-items: center; justify-content: center; }
+html body .blog-layout-5.style1 .vs-blog .blog-meta { position: static !important; transform: none; left: auto; bottom: auto; width: auto; max-width: 100%; display: inline-block; margin: 0 0 18px; padding: 8px 18px; }
+.blog-layout-5.style1 .blog-meta a { margin: 0 12px 0 0; white-space: nowrap; display: inline-block; }
+.blog-layout-5.style1 .blog-meta a:last-child { margin-right: 0; }
+.blog-layout-5 .slick-track { display: flex !important; align-items: stretch; }
+.blog-layout-5 .slick-slide { height: auto; display: flex; }
+.blog-layout-5 .slick-slide > div { display: flex; width: 100%; }
+.blog-layout-5 .slick-slide [class*="col-"] { display: flex; width: 100%; }
+.blog-layout-5.style1 .vs-blog { width: 100%; height: 100%; }
+.blog-layout-5.style1 .blog-content { display: flex; flex-direction: column; align-items: flex-start; flex: 1 1 auto; }
+.blog-layout-5.style1 .blog-content .vs-btn { margin-top: auto; }
+@media (max-width: 1199px) {
+  .blog-layout-5.style1 .blog-content { padding-top: 32px; }
+}
+
+/* Chiffres clés : préfixe et nombre sur une seule ligne (Dec 10) */
+.vs-counter .counter-style .sec-title3 { white-space: nowrap; }
+
+/* Vrais avis Google (Dec 10) */
+.jr-reviews { align-items: flex-start; }
+.jr-review { background: #fff; border: 1px solid var(--border-color, #e5e0d8); border-radius: 16px; padding: 24px 22px; display: flex; flex-direction: column; text-align: left; }
+.jr-review-stars { color: #f09100; font-size: 15px; margin-bottom: 12px; letter-spacing: 2px; }
+.jr-review-text { font-size: 15px; line-height: 1.6; color: var(--title-color); margin-bottom: 16px; }
+.jr-review-author { margin: 0; font-weight: 700; color: var(--title-color); }
+.jr-review-author i { color: var(--theme-color); margin-right: 6px; }
+@media (min-width: 1200px) {
+  .blog-layout-5.style1 .vs-blog { align-items: stretch; }
+  .blog-layout-5.style1 .vs-blog .blog-img > a:not(.blog-date) { display: block; height: 100%; }
+  .blog-layout-5.style1 .vs-blog .blog-img img { height: 100%; object-fit: cover; }
+}
